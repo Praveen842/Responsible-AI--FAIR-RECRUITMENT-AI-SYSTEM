@@ -1,0 +1,9 @@
+Flask
+flask-cors
+scikit-learn
+pandas
+numpy
+spacy
+fairlearn
+shap
+PyPDF2
